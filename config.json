@@ -1,0 +1,70 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "src": "src/pages/Index.tsx"
+    }
+  ],
+  "components": [
+    {
+      "name": "ContactSection",
+      "src": "src/components/ContactSection.tsx",
+      "route": "/preview/contact-section"
+    },
+    {
+      "name": "CoursesSection",
+      "src": "src/components/CoursesSection.tsx",
+      "route": "/preview/courses-section"
+    },
+    {
+      "name": "FaqSection",
+      "src": "src/components/FaqSection.tsx",
+      "route": "/preview/faq-section"
+    },
+    {
+      "name": "Footer",
+      "src": "src/components/Footer.tsx",
+      "route": "/preview/footer"
+    },
+    {
+      "name": "HeroSection",
+      "src": "src/components/HeroSection.tsx",
+      "route": "/preview/hero-section"
+    },
+    {
+      "name": "HiringPartnersSection",
+      "src": "src/components/HiringPartnersSection.tsx",
+      "route": "/preview/hiring-partners-section"
+    },
+    {
+      "name": "MentorsSection",
+      "src": "src/components/MentorsSection.tsx",
+      "route": "/preview/mentors-section"
+    },
+    {
+      "name": "Navbar",
+      "src": "src/components/Navbar.tsx",
+      "route": "/preview/navbar"
+    },
+    {
+      "name": "PlacementsSection",
+      "src": "src/components/PlacementsSection.tsx",
+      "route": "/preview/placements-section"
+    },
+    {
+      "name": "ReviewsSection",
+      "src": "src/components/ReviewsSection.tsx",
+      "route": "/preview/reviews-section"
+    },
+    {
+      "name": "StatsSection",
+      "src": "src/components/StatsSection.tsx",
+      "route": "/preview/stats-section"
+    },
+    {
+      "name": "ThemeSwitcher",
+      "src": "src/components/ThemeSwitcher.tsx",
+      "route": "/preview/theme-switcher"
+    }
+  ]
+}
